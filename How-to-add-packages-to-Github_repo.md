@@ -12,15 +12,15 @@ shopt -s dotglob
 
 5)cd /path/to/cloned/repository/
 
-6)Add the changes:
+###6)Add the changes:
 
 git add .
 
-7) Commit the changes:
+###7) Commit the changes:
 
 git commit -m "Initial commit"
 
-8) Push to GitHub:
+###8) Push to GitHub:
 
 git push origin master
 
