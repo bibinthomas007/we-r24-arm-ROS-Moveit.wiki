@@ -23,3 +23,6 @@ git commit -m "Initial commit"
 8) Push to GitHub:
 
 git push origin master
+
+9) Would need to create token insted of password
+
